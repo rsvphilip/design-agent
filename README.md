@@ -29,13 +29,15 @@ claude
 
 Setting up is the agent's first job: it checks the environment, adds the Mobbin and Playwright MCPs, walks you through the two things only you can do (restarting the session after MCPs are added, Mobbin OAuth via `/mcp`, and logging into your product in the browser window — the agent never touches credentials), verifies it can reach a logged-in page, and records everything in `context/setup.md`. Future sessions read that file and skip setup.
 
+**Logged-in products in headless/remote sessions:** log in once locally, let the agent save an `auth-state.json` (cookies + localStorage), and transfer that file to the remote environment as a secret. The agent loads it and is authenticated with no browser window. The file expires with the cookies (regenerate locally when it does) and must stay out of git — the agent gitignores it.
+
 ## 3. Run it
 
 ```
 /ux-audit onboarding flow
 ```
 
-It starts by reading your repo's product/business/user context (Phase 0), then audits. It pauses after Phase 3 (proposed direction) and wait for your approval before doing detailed research and the prototype.
+It always audits first — no competitor research happens before the audit. After the audit it stops and asks what you want to build; after proposing a direction it stops again for your approval. Only then does detailed research and the prototype happen.
 
 ## What's in here
 
