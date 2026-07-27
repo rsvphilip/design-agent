@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "cost-report": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/cost-report/SKILL.md",
+      "computedHash": "20aa6cc455ed76614d5cfe8882f679d2f3447080f7a0bf516737bfe1b53968bc"
+    },
+    "coverage-gaps": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/coverage-gaps/SKILL.md",
+      "computedHash": "f5e930ad715a7fe2034ffcfe8df5f088fbccc294fdf823205498666c00a9a847"
+    },
+    "generate-eval": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/generate-eval/SKILL.md",
+      "computedHash": "d80649f00872fb5a3d2860233d47dd5a3a998de1dc135e77f8cd2dcca18dcfd9"
+    },
+    "health-check": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/health-check/SKILL.md",
+      "computedHash": "7906882f50e18d2dac638614488a66365f15542eee22890b9ef45c40902e9f8b"
+    },
+    "instrument-agent": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/instrument-agent/SKILL.md",
+      "computedHash": "fe10c4427ca9c834be516416c67f72b4cb6524dca1163460dcdb4cd15b89c1da"
+    },
+    "scaffold-agent": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/scaffold-agent/SKILL.md",
+      "computedHash": "3d056f5cb42da1b8a7ecbf197a3967ff12863655753dd334bb09f9a64a5eed5d"
+    },
+    "trace-triage": {
+      "source": "observability-oss/progress-observability-plugin",
+      "sourceType": "github",
+      "skillPath": "skills/trace-triage/SKILL.md",
+      "computedHash": "56ae6587ffd7efecca17a864f3efe4f379000e3b3fb3aebd1839337cab137bda"
+    }
+  }
+}
